@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Motor 1 RPM", "value": 1500, "unit": "rpm", "status": "OK" },
+  { "id": 2, "name": "Tank Temperatur", "value": 55, "unit": "°C", "status": "OK" },
+  { "id": 3, "name": "Tryck P1", "value": 3.5, "unit": "bar", "status": "OK" },
+  { "id": 4, "name": "PLC CPU Last", "value": 35, "unit": "%", "status": "OK" }
+]
